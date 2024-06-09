@@ -1,7 +1,14 @@
 This is a staging place for Tech Debt items; these shall be batched into tickets at times.
 
-Items:
+## Items
 
-- Function `ExtractLHSTable` in module `parserutil`.
+| Description | Ticket (if any) | 
+| ---- | ---- |
+| Function `ExtractLHSTable` in module `parserutil`   |     |
+| Same resource, different method inside same query is not supported   |     |
+|     |     |
+|     |     |
+|     |     |
+|     |     |
 
 
